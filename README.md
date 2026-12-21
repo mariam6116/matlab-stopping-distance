@@ -1,7 +1,7 @@
 # Vehicle Stopping Distance Model (MATLAB)
 Models total stopping distance vs. speed for dry, wet, snowy, and icy roads.
 
-![Plot](stopping_distance_matlab.jpg)
+![Plot](stopping distance matlab.jpg)
 
 ## Method
 Total stopping distance = reaction distance + braking distance.
